@@ -1,6 +1,6 @@
 {
   repo = "https://charts.bitnami.com/bitnami/";
   chart = "nginx";
-  version = "25.2.19";
-  chartHash = "sha256-AjCkP1BpLICZXWJ3VthwlvD6wkkcenB7j9BqfXwvqpw=";
+  version = "25.2.20";
+  chartHash = "sha256-aaI2+B74ZqxeEzCWpwINjL09hbROUqZhEVnL5SWyP6A=";
 }
