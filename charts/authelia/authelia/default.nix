@@ -1,6 +1,6 @@
 {
   repo = "https://charts.authelia.com/";
   chart = "authelia";
-  version = "0.11.22";
-  chartHash = "sha256-cD5IfHrr6vDkVOkBGca0E9JhhT+9eq47tHHjr8GTMzw=";
+  version = "0.11.23";
+  chartHash = "sha256-krPBKXN1RapNXqPMtuujd+LylRL2H128+nqHzLV2T3U=";
 }
