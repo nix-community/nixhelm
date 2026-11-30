@@ -1,6 +1,6 @@
 {
   repo = "https://charts.bitnami.com/bitnami/";
   chart = "mongodb";
-  version = "20.0.23";
-  chartHash = "sha256-zH1RYSbGb6KQPZi+8+Ocg2ewTyHS31/zj9l8WeFeNHM=";
+  version = "20.0.24";
+  chartHash = "sha256-FeWWrmOEjQqwy6z4ezRiCgmki3M/andbs/Kd7oTnbkg=";
 }
