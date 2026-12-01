@@ -1,6 +1,6 @@
 {
   repo = "https://grafana.github.io/helm-charts/";
   chart = "mimir-distributed";
-  version = "6.2.2";
-  chartHash = "sha256-seb9H1ZWzqRTcBK/IxwplLjQkC/2HJgFq1cAyZNBN4U=";
+  version = "6.2.3";
+  chartHash = "sha256-8/zs/FUEIyCy9nRyMl5S5+52EVRpYdN29twXTl4/6Ko=";
 }
