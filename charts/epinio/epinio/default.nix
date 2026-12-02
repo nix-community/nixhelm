@@ -1,6 +1,6 @@
 {
   repo = "https://epinio.github.io/helm-charts";
   chart = "epinio";
-  version = "1.14.3";
-  chartHash = "sha256-2+xGN7D0CnKCsiw53XC4Do0B2HlF+mQTpa665Ey5Swg=";
+  version = "1.14.4";
+  chartHash = "sha256-j09F0V38gvhcHxV4MBMmh5eUOmfX1l2rgu3JtXnvP9k=";
 }
