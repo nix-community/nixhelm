@@ -2,6 +2,14 @@
 
 All notable changes to this project will be documented in this file.
 
+## 2026-12-01
+
+### helmupdater 0.2.10
+
+#### Changed
+
+- Cache HTTP repository index per run and parse it with libyaml, speeding up updates of charts sharing a large repo (e.g. bitnami).
+
 ## 2026-08-11
 
 ### helmupdater 0.2.9
