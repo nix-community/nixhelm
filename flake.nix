@@ -101,7 +101,7 @@
 
         formatter = pkgs.nixfmt-tree;
 
-        devShell =
+        devShells.default =
           let
             editableOverlay = workspace.mkEditablePyprojectOverlay {
               root = "$REPO_ROOT";
