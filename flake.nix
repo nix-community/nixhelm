@@ -81,12 +81,16 @@
         );
 
         virtualenv = pythonSet.mkVirtualEnv "nixhelm-venv" workspace.deps.default;
+        inherit (pkgs.callPackage pyproject-nix.build.util { }) mkApplication;
       in
       {
         chartsDerivations = self.charts { inherit pkgs; };
 
         packages = {
-          helmupdater = virtualenv;
+          helmupdater = mkApplication {
+            venv = virtualenv;
+            package = pythonSet.helmupdater;
+          };
           default = self.packages.${system}.helmupdater;
         };
 
