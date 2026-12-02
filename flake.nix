@@ -94,6 +94,28 @@
           default = self.packages.${system}.helmupdater;
         };
 
+        checks = {
+          pytest =
+            let
+              testEnv = pythonSet.mkVirtualEnv "helmupdater-test-env" workspace.deps.all;
+              src = pkgs.lib.fileset.toSource {
+                root = ./.;
+                fileset = pkgs.lib.fileset.unions [
+                  ./src
+                  ./tests
+                  ./pyproject.toml
+                  ./uv.lock
+                ];
+              };
+            in
+            pkgs.runCommand "helmupdater-pytest" { nativeBuildInputs = [ testEnv ]; } ''
+              cp -r ${src}/. .
+              chmod -R u+w .
+              pytest -p no:cacheprovider
+              touch $out
+            '';
+        };
+
         apps = {
           helmupdater = {
             type = "app";
