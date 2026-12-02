@@ -1,6 +1,6 @@
 {
   repo = "https://charts.sysdig.com/";
   chart = "sysdig-deploy";
-  version = "1.123.5";
-  chartHash = "sha256-apu/1ZLoyShSAxLHdUHSpCKknbFm3wUGZpigeW9cYAg=";
+  version = "1.123.6";
+  chartHash = "sha256-znrA1CHRtYCz4ArcKAYlDhT/b/w4DigPYm6G95oQKMM=";
 }
