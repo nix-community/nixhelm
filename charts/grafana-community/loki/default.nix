@@ -1,6 +1,6 @@
 {
   repo = "https://grafana-community.github.io/helm-charts/";
   chart = "loki";
-  version = "21.6.4";
-  chartHash = "sha256-Vlx1yAavuEYzvt+E31Ya7xrS2E/RgBzWfCvRxTU++ak=";
+  version = "21.6.5";
+  chartHash = "sha256-7IV7o1D+tV7/p/SdZJpkPIv9B/mFad/172exO/LzQtA=";
 }
