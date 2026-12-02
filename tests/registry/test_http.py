@@ -10,6 +10,7 @@ from unittest.mock import patch
 import pytest
 
 from helmupdater.registry import HTTPRegistry
+from helmupdater.registry.http import _fetch_index
 
 REGISTRY_URL = "http://localhost:45010/"
 REGISTRY_NAME = "local"
@@ -71,3 +72,42 @@ class TestHTTPRegistry:
         assert len(versions) == 2
         version_strings = [v.version for v in versions]
         assert version_strings == ["1.0.0", "2.0.0"]
+
+
+class TestHTTPRegistryIndexCache:
+    INDEX = """
+entries:
+  foo:
+    - version: 1.0.0
+    - version: 1.1.0
+  bar:
+    - version: 2.0.0
+"""
+
+    @pytest.fixture(autouse=True)
+    @staticmethod
+    def clear_cache():
+        _fetch_index.cache_clear()
+        yield
+        _fetch_index.cache_clear()
+
+    @patch("helmupdater.registry.http.requests.get")
+    def test_index_fetched_once_per_url(self, mock_get):
+        mock_get.return_value.text = self.INDEX
+
+        foo = HTTPRegistry("http://example.com/charts", "example").get_versions("foo")
+        bar = HTTPRegistry("http://example.com/charts/", "example").get_versions("bar")
+
+        assert [v.version for v in foo] == ["1.0.0", "1.1.0"]
+        assert [v.version for v in bar] == ["2.0.0"]
+        mock_get.assert_called_once()
+
+    @patch("helmupdater.registry.http.requests.get")
+    def test_missing_chart_uses_cached_index(self, mock_get):
+        mock_get.return_value.text = self.INDEX
+        registry = HTTPRegistry("http://example.com/charts", "example")
+
+        registry.get_versions("foo")
+        with pytest.raises(ValueError):
+            registry.get_versions("nonexistent")
+        mock_get.assert_called_once()

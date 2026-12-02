@@ -1,9 +1,31 @@
 """HTTP-based Helm chart repository implementation."""
 
+from functools import cache
+
 import requests
 import yaml
 
 from helmupdater.chart.chart_version import ChartVersion, parse_versions
+from helmupdater.logging import get_logger
+
+log = get_logger()
+
+_YamlLoader = getattr(yaml, "CSafeLoader", yaml.SafeLoader)
+
+
+@cache
+def _fetch_index(index_url: str, timeout: int) -> dict[str, list[str]]:
+    """Fetch index.yaml once per process; returns chart name -> versions."""
+    log.debug("fetching repository index", url=index_url)
+    response = requests.get(index_url, timeout=timeout)
+    response.raise_for_status()
+    response.encoding = "utf8"
+    index = yaml.load(response.text, Loader=_YamlLoader)
+
+    return {
+        name: [entry["version"] for entry in entries]
+        for name, entries in (index.get("entries") or {}).items()
+    }
 
 
 class HTTPRegistry:
@@ -42,18 +64,13 @@ class HTTPRegistry:
         Raises:
             ValueError: If chart is not found in index.yaml
         """
-        response = requests.get(
-            f"{self.base_url}index.yaml",
-            timeout=self.timeout,
-        )
-        response.encoding = "utf8"
-        index = yaml.safe_load(response.text)
+        index = _fetch_index(f"{self.base_url}index.yaml", self.timeout)
 
-        chart_entries = index.get("entries", {}).get(chart_name)
-        if chart_entries is None:
+        versions = index.get(chart_name)
+        if versions is None:
             raise ValueError(f"Chart {chart_name} is not found in the repo.")
 
-        return [entry["version"] for entry in chart_entries]
+        return list(versions)
 
     def get_versions(self, chart_name: str) -> list[ChartVersion]:
         """
