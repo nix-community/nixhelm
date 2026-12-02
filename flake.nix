@@ -81,13 +81,39 @@
         );
 
         virtualenv = pythonSet.mkVirtualEnv "nixhelm-venv" workspace.deps.default;
+        inherit (pkgs.callPackage pyproject-nix.build.util { }) mkApplication;
       in
       {
         chartsDerivations = self.charts { inherit pkgs; };
 
         packages = {
-          helmupdater = virtualenv;
+          helmupdater = mkApplication {
+            venv = virtualenv;
+            package = pythonSet.helmupdater;
+          };
           default = self.packages.${system}.helmupdater;
+        };
+
+        checks = {
+          pytest =
+            let
+              testEnv = pythonSet.mkVirtualEnv "helmupdater-test-env" workspace.deps.all;
+              src = pkgs.lib.fileset.toSource {
+                root = ./.;
+                fileset = pkgs.lib.fileset.unions [
+                  ./src
+                  ./tests
+                  ./pyproject.toml
+                  ./uv.lock
+                ];
+              };
+            in
+            pkgs.runCommand "helmupdater-pytest" { nativeBuildInputs = [ testEnv ]; } ''
+              cp -r ${src}/. .
+              chmod -R u+w .
+              pytest -p no:cacheprovider
+              touch $out
+            '';
         };
 
         apps = {
@@ -101,7 +127,7 @@
 
         formatter = pkgs.nixfmt-tree;
 
-        devShell =
+        devShells.default =
           let
             editableOverlay = workspace.mkEditablePyprojectOverlay {
               root = "$REPO_ROOT";
@@ -118,6 +144,7 @@
               pkgs.kubernetes-helm
               pkgs.crane
               pkgs.curl
+              pkgs.jq
             ];
 
             env = {
