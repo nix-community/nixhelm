@@ -4,6 +4,12 @@ All notable changes to this project will be documented in this file.
 
 ## 2026-12-01
 
+### General
+
+#### Changed
+
+- Switched bitnami charts to the OCI registry `oci://registry-1.docker.io/bitnamicharts`.
+
 ### helmupdater 0.2.10
 
 #### Changed
