@@ -118,6 +118,7 @@
               pkgs.kubernetes-helm
               pkgs.crane
               pkgs.curl
+              pkgs.jq
             ];
 
             env = {
