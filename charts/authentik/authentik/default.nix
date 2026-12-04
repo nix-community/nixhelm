@@ -1,6 +1,6 @@
 {
   repo = "https://charts.goauthentik.io/";
   chart = "authentik";
-  version = "2026.8.7";
-  chartHash = "sha256-BYZUa4s+9PX52BriyOWfe8DntUzTWTOqRVaRu2EcCo0=";
+  version = "2026.11.0";
+  chartHash = "sha256-8VeqI2Mm+op2JNIYduOR3VQIUW3RSVL8UAFmNrxIypo=";
 }
