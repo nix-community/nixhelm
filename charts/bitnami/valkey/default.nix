@@ -1,6 +1,6 @@
 {
   repo = "oci://registry-1.docker.io/bitnamicharts";
   chart = "valkey";
-  version = "6.3.21";
-  chartHash = "sha256-VEDwzusuV7Gb7PcbdHhDGp4XYB+nI0K/gt0ZnESeBOs=";
+  version = "7.0.1";
+  chartHash = "sha256-87MUVqxsrQfXcD9Yz0vaWzSimy3QEXQ/FW+DTJYQxbA=";
 }
