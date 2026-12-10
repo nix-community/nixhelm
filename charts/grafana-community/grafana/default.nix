@@ -1,6 +1,6 @@
 {
   repo = "https://grafana-community.github.io/helm-charts/";
   chart = "grafana";
-  version = "14.8.0";
-  chartHash = "sha256-9UeyBL5oS7IEb/YamkWIASpklONzT0pFKJX+Z+p0JfA=";
+  version = "15.0.0";
+  chartHash = "sha256-m7lec+Yb6xeiOQ1NIMN6xoJlrcgg1Bw+d4jE3K+Xmqk=";
 }
