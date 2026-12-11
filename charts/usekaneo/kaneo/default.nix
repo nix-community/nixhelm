@@ -1,6 +1,6 @@
 {
   repo = "oci://ghcr.io/usekaneo/charts";
   chart = "kaneo";
-  version = "2.51.0";
-  chartHash = "sha256-U9K6Z/SNOi7TB0fzQ0NJzb7zMOFRvXe5M+C6T7vMzs4=";
+  version = "2.52.0";
+  chartHash = "sha256-x553DO0ylxI3ju2p+dPorSoWJChz1i1VT9pjkiRn/Us=";
 }
