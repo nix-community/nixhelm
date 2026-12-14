@@ -1,6 +1,6 @@
 {
   repo = "https://zotregistry.dev/helm-charts";
   chart = "zot";
-  version = "0.2.0";
-  chartHash = "sha256-Dy6OsGlSyLsy1ESWvGbC2d7HeEgpD2UEqo4eue1xmUM=";
+  version = "0.2.2";
+  chartHash = "sha256-gCaXYmot1cmbhZaDBghGVixUCbNYe0vbqa1wNSf5j+A=";
 }
