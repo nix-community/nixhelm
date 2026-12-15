@@ -1,6 +1,6 @@
 {
   repo = "https://kiali.org/helm-charts/";
   chart = "kiali-operator";
-  version = "2.36.0";
-  chartHash = "sha256-ULcOCSpkWqmIj1rxYTKCvHeVN43CpEXskroT2NYRbEM=";
+  version = "2.36.1";
+  chartHash = "sha256-RA4jhkL9JdAN1EIdT3D6iFxbsObMo8tNTZow57DUqNk=";
 }
