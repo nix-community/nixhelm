@@ -1,6 +1,6 @@
 {
   repo = "oci://ghcr.io/rajsinghtech/charts";
   chart = "garage-operator";
-  version = "0.9.10";
-  chartHash = "sha256-Z9h4FqVZkCuQzfwirjPpQn6q/g7Sd+fNQn9yoHRd2tE=";
+  version = "0.10.0";
+  chartHash = "sha256-0rhik3rQ+4Ee9peOBHGObh4M5U5O/SxvxUpwpINx2tA=";
 }
