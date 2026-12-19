@@ -1,6 +1,6 @@
 {
   repo = "https://prometheus-community.github.io/helm-charts/";
   chart = "kube-prometheus-stack";
-  version = "96.7.0";
-  chartHash = "sha256-xX/2/Vfy+1XEoMHq23BZHcKwtkc+n05mxG61t1k6PTg=";
+  version = "96.8.2";
+  chartHash = "sha256-Tb2mDq8BOGiuWwCur3GdEzrfHUi2kcJ2Fbd4wjvU/TM=";
 }
