@@ -1,6 +1,6 @@
 {
   repo = "oci://ghcr.io/istio/release/charts";
   chart = "base";
-  version = "1.30.9";
-  chartHash = "sha256-6Iw0IzYzqN5wTLWUcHVrsOWYvomUOSRZDeRC1dXEZgI=";
+  version = "1.32.2";
+  chartHash = "sha256-QOv2DtTHfejbxebEYjdOJrjqzlttu5daIfpP6EYngSs=";
 }
