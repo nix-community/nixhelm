@@ -1,6 +1,6 @@
 {
   repo = "https://ot-container-kit.github.io/helm-charts";
   chart = "redis-operator";
-  version = "0.27.0";
-  chartHash = "sha256-ngNmB9+jZ/ABlgbMRA7P5EU/sw+fA1gbLFgXQZSZLb0=";
+  version = "0.28.1";
+  chartHash = "sha256-M28M5gc9jpn6/SDO4DaXJI8bSPNb4jkM2EnO+8HTFzw=";
 }

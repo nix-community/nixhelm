@@ -1,6 +1,6 @@
 {
   repo = "oci://registry.dagger.io";
   chart = "dagger-helm";
-  version = "0.21.12";
-  chartHash = "sha256-fIRw7INJLbeQD64KHNBfT9OXe/sBopE5QVjmBR4tD4w=";
+  version = "1.0.0";
+  chartHash = "sha256-syqYoA3pFzGRP2i1pgpig0NFupRq+lvka6e8FocPNVc=";
 }

@@ -1,6 +1,6 @@
 {
   repo = "oci://registry-1.docker.io/bitnamicharts";
   chart = "mongodb";
-  version = "20.0.24";
-  chartHash = "sha256-FeWWrmOEjQqwy6z4ezRiCgmki3M/andbs/Kd7oTnbkg=";
+  version = "20.0.26";
+  chartHash = "sha256-dcKnjCigC/pjVAkmvWQk0YvoYj+EOiEZQaBpN2C4yiQ=";
 }

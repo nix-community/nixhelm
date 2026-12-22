@@ -1,6 +1,6 @@
 {
   repo = "https://traefik.github.io/charts/";
   chart = "traefik";
-  version = "43.0.0";
-  chartHash = "sha256-+uAF9qzr3yy+Daij/HPQKx7ANOK56eeSco9MxgHG9w8=";
+  version = "43.3.1";
+  chartHash = "sha256-If5Ouy2KBUUiuzyMg7959pSSVVBNu//A7G/hP01IOlw=";
 }

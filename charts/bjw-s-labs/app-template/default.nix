@@ -1,6 +1,6 @@
 {
   repo = "https://bjw-s-labs.github.io/helm-charts/";
   chart = "app-template";
-  version = "5.3.0";
-  chartHash = "sha256-xIF2OVM6Oy29ooIPDE6lD8Do1DQhkOjVuMv9C0hr22g=";
+  version = "5.4.0";
+  chartHash = "sha256-noN4PHMsfigzUGxF/EESbP6TzQ3SY8idNC7rns2AKFg=";
 }

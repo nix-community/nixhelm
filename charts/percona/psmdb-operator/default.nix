@@ -1,6 +1,6 @@
 {
   repo = "https://percona.github.io/percona-helm-charts";
   chart = "psmdb-operator";
-  version = "1.23.2";
-  chartHash = "sha256-XhR5ByWpZKtRC38Gjg7hsEDZXBTYtKRIA1XHSJezM7Q=";
+  version = "1.24.0";
+  chartHash = "sha256-NCJQPmiSTx5IxqnWngn6OXq8fXICbluAH2wpsq5J+ko=";
 }
