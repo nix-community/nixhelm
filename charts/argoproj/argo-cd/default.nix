@@ -1,6 +1,6 @@
 {
   repo = "https://argoproj.github.io/argo-helm/";
   chart = "argo-cd";
-  version = "10.20.12";
-  chartHash = "sha256-zVZ6VwzYL0F6nWUGmqze7WGx2xIfggcQky6OJVsZH6c=";
+  version = "10.20.13";
+  chartHash = "sha256-5v9KifWnAPBkT0haGLk9wApyknG5JtnNsrEwfppciI0=";
 }
