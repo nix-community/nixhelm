@@ -1,6 +1,6 @@
 {
   repo = "https://victoriametrics.github.io/helm-charts/";
   chart = "victoria-metrics-cluster";
-  version = "0.57.0";
-  chartHash = "sha256-UGUb0oPW3uJ+kuhWz5lpE+6ylQLFvIa+yTwssuVf2jE=";
+  version = "0.58.0";
+  chartHash = "sha256-iT/It5Dzzs2PtuRzB/tZn1ouimd0PrPScF8Z8XwpOY0=";
 }
