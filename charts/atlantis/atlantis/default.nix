@@ -1,6 +1,6 @@
 {
   repo = "https://runatlantis.github.io/helm-charts/";
   chart = "atlantis";
-  version = "7.9.0";
-  chartHash = "sha256-i8M2hmbdp2i53jw6FWFIcr8WvbH+pQafBtSrncC2RSo=";
+  version = "7.10.0";
+  chartHash = "sha256-bt0uxa0hVhJBOmqBw6ZGW5E9SR46X6QBj+jPBABmTZw=";
 }
