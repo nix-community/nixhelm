@@ -1,6 +1,6 @@
 {
   repo = "oci://registry-1.docker.io/bitnamicharts";
   chart = "wordpress";
-  version = "34.2.16";
-  chartHash = "sha256-xE34iw+/HiU14PAu9gvNyhEf5pOqRpedNQVhiMnVYG8=";
+  version = "34.2.18";
+  chartHash = "sha256-Sd60v/hePjO0QB6o+GtXXfGdbKgz8Sj16XoTp5hL5yU=";
 }
