@@ -1,6 +1,6 @@
 {
   repo = "oci://registry-1.docker.io/bitnamicharts";
   chart = "postgresql";
-  version = "18.12.34";
-  chartHash = "sha256-Z/JvRW2EqpUc/yeTSn2WTRvVqhmIjawdAz1j3MHabGg=";
+  version = "19.0.0";
+  chartHash = "sha256-B6L7wS4LGG9bgYeBa1teMV2id+3mc1wo/4gTSfz7uS0=";
 }
